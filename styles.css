@@ -1,0 +1,49 @@
+body {
+    font-family: "Arial", sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+    text-align: center;
+    margin: 0px;
+    padding: 0px;
+  }
+  
+  .contact-form {
+    background-color: #3498db;
+    color: white;
+    padding: 10px;
+  }
+  
+  .input_form{
+    width:70% ;
+    padding: 5px;
+    margin: 10px 0px;
+    box-sizing: border-box;
+    border: solid 1px #3498db;
+    border-radius: 5px;
+  }
+
+    button{
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        width: 30%;
+    }
+
+  /* Header Styling */
+  header {
+    background-color: #3498db;
+    color: white;
+    padding: 10px;
+  }
+  
+  label {
+    color: white;
+    font-size: 16px;
+    margin-top: 50px;
+  }
+  
+  button {
+    background-color: #1324e4;
+    color: white;
+  }
+  
